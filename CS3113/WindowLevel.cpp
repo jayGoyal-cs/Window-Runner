@@ -165,7 +165,7 @@ void WindowLevel::initialise()
     SetWindowSize((int)width, (int)height);
     SetWindowPosition((int)(layout.x * GetMonitorWidth(GetCurrentMonitor())),
                       (int)(layout.y * GetMonitorHeight(GetCurrentMonitor())));
-    ClearWindowState(FLAG_WINDOW_HIDDEN);   // Show it once it's in place
+    ClearWindowState(FLAG_WINDOW_HIDDEN);   // Show it once its in place
 
     /*
         ----------- MAP -----------
@@ -284,7 +284,7 @@ void WindowLevel::initialise()
 
         mGameState.goal = new Entity(
             { (column + 0.5f) * TILE_SIZE, floorY - 28.0f },
-            { 50.0f, 56.0f },
+            { 50.0f, 56.0f },   
             (IMAGES + "flower.png").c_str(),
             NONE
         );
@@ -387,7 +387,7 @@ void WindowLevel::update(float deltaTime)
 
         if (owner != role) return;
 
-        // It's ours so change its screen position to this window's position
+        // Its ours so change its screen position to this windows position
         mHasPlayer = true;
         mGameState.player->activate();
         mGameState.player->setPosition({ position.x - windowPos.x, position.y - windowPos.y });
@@ -395,7 +395,7 @@ void WindowLevel::update(float deltaTime)
         mFacing = facing;
         mStartTimer = 0.0f;   // No countdown when walking in
 
-        // Order rule: a bridge only counts if it's the next one
+        // Order rule: a bridge only counts if its the next one
         mNextBridge = nextBridge;
         int bridge  = bridgeIndex();
         if (bridge >= 0 && mNextBridge == bridge) mNextBridge = bridge + 1;
@@ -406,7 +406,7 @@ void WindowLevel::update(float deltaTime)
         // Different sound for falling in vs walking in
         PlaySound(velocity.y > 100.0f ? appearSound : hopSound);
 
-        // Don't flip if it walks in already standing in a flip zone
+        // Dont flip if it walks in already standing in a flip zone
         mInFlipZone = touchingFlipZone();
     }
 

@@ -73,6 +73,10 @@ void switchToScene(SceneID id)
 
     gDragging = false;   // Stop dragging when the scene changes
 
+    // Delete the old wizard info when you lose
+    // so it doesn't show up again when you retry
+    if (id == LOSE) std::remove("player.txt");
+
     gCurrentSceneID = id;
     gCurrentScene   = gLevels[id];
 

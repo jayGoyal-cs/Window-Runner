@@ -1,0 +1,9 @@
+# Build output
+*.exe
+raylib_app
+
+# Files the game writes at runtime to sync its windows
+player.txt
+scene.txt
+quit.txt
+window_*.txt

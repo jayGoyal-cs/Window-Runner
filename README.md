@@ -72,6 +72,6 @@ assets/             Sprites and audio
 ## Credits
 
 - **Art:** the wizard, slimes, plants, and mossy tileset are from [Mossy Cavern](https://maaot.itch.io/mossy-cavern) by **Maaot**.
-<!-- Music & sound effects: add the source and creator here -->
+- **Music and sound effects:** generated with code with help from Claude (Anthropic's AI assistant).
 
 Code, level design, and game design by Jay Goyal.
